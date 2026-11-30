@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">STM8 Flasher</string>
+    <string name="target">Target: %1$s</string>
+    <string name="st_none">ST-Link not connected (OTG)</string>
+    <string name="st_permission">ST-Link found — allow USB access</string>
+    <string name="st_ready">ST-Link ready (%1$s)</string>
+    <string name="file">File: %1$s</string>
+    <string name="file_none">No .ihx file selected</string>
+    <string name="btn_wake">Wake (LCD on)</string>
+    <string name="btn_sleep">LCD off</string>
+    <string name="btn_mqtt">MQTT…</string>
+    <string name="btn_info">Info</string>
+    <string name="btn_backup">Backup</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_pick">Choose .ihx</string>
+    <string name="btn_write">Write</string>
+    <string name="done">done in %1$.1f s</string>
+    <string name="confirm_write">Write %1$s (%2$d bytes) to %3$s flash?\n\nOnly changed blocks are written, then verified. Option bytes and EEPROM are not touched.</string>
+    <string name="hint_power">Power the valve from its batteries (ST-Link 3.3 V unconnected). A sleeping MCU does not answer SWIM: touch a key or use Wake first.</string>
+    <string name="wake_sent">display_always_on ON sent — the MCU stays awake</string>
+    <string name="sleep_sent">display_always_on OFF sent</string>
+    <string name="mqtt_host">Broker host[:port]</string>
+    <string name="mqtt_user">User</string>
+    <string name="mqtt_pass">Password</string>
+    <string name="mqtt_base">Base topic (zigbee2mqtt)</string>
+    <string name="mqtt_device">Device friendly name or IEEE</string>
+</resources>

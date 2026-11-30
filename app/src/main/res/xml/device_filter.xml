@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ST-Link V2 i V2-1 (VID 0x0483) -->
+    <usb-device vendor-id="1155" product-id="14152" />
+    <usb-device vendor-id="1155" product-id="14155" />
+</resources>

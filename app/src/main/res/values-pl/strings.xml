@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="target">Układ: %1$s</string>
+    <string name="st_none">ST-Link niepodłączony (OTG)</string>
+    <string name="st_permission">Wykryto ST-Link — zezwól na dostęp USB</string>
+    <string name="st_ready">ST-Link gotowy (%1$s)</string>
+    <string name="file">Plik: %1$s</string>
+    <string name="file_none">Nie wybrano pliku .ihx</string>
+    <string name="btn_wake">Obudź (LCD on)</string>
+    <string name="btn_sleep">LCD off</string>
+    <string name="btn_mqtt">MQTT…</string>
+    <string name="btn_info">Info</string>
+    <string name="btn_backup">Kopia</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_pick">Wybierz .ihx</string>
+    <string name="btn_write">Wgraj</string>
+    <string name="done">gotowe w %1$.1f s</string>
+    <string name="confirm_write">Wgrać %1$s (%2$d B) do flash %3$s?\n\nZapisywane są tylko zmienione bloki, potem weryfikacja. Option bytes i EEPROM bez zmian.</string>
+    <string name="hint_power">Zasilaj głowicę z baterii (3,3 V z ST-Linka niepodłączone). Uśpiony MCU nie odpowiada na SWIM: dotknij klawisza albo najpierw Obudź.</string>
+    <string name="wake_sent">Wysłano display_always_on ON — MCU nie zaśnie</string>
+    <string name="sleep_sent">Wysłano display_always_on OFF</string>
+    <string name="mqtt_host">Broker host[:port]</string>
+    <string name="mqtt_user">Użytkownik</string>
+    <string name="mqtt_pass">Hasło</string>
+    <string name="mqtt_base">Temat bazowy (zigbee2mqtt)</string>
+    <string name="mqtt_device">Nazwa urządzenia w Z2M albo IEEE</string>
+</resources>
