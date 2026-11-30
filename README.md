@@ -37,6 +37,9 @@ ST-Link is plugged in).
 3. **Write** the firmware already in the valve — `0 block(s) programmed`, verify OK.
 4. Then write the new firmware.
 
+## Download
+APK: **[Releases](https://github.com/bartek666666/stm8-swim-flasher-android/releases)** (debug-signed; allow installing from unknown sources).
+
 ## Build
 Android SDK (compileSdk 37, build-tools 37.0.0), JDK 21, no third-party libraries:
 ```sh
