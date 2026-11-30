@@ -2,8 +2,8 @@
 
 ## Stack / środowisko
 - Kotlin, bez bibliotek (JUnit tylko w testach); `pl.bartek.stm8flash` 0.2, minSdk 28 (Note 8 = Android 9, Note 10+ = Android 12)
-- Jak `tof-scanner`: JDK 21 (`gradle.properties`), SDK `/opt/android-sdk`, compileSdk 37, build-tools 37.0.0, AGP 9.4.1 (wbudowany Kotlin)
-- `./gradlew test assembleDebug` → `adb -s 100.79.134.118:5555 install -r app/build/outputs/apk/debug/app-debug.apk`; logi `adb logcat -s Stm8Flash`
+- Jak `tof-scanner`: JDK 21 (`JAVA_HOME=/usr/lib/jvm/java-21-openjdk`, system default to 27), SDK `/opt/android-sdk`, compileSdk 37, build-tools 37.0.0, AGP 9.4.1 (wbudowany Kotlin)
+- `./gradlew test assembleDebug` → `adb -s <telefon> install -r app/build/outputs/apk/debug/app-debug.apk`; logi `adb logcat -s Stm8Flash`
 - Licencja **GPL-2.0-or-later** (port stm8flash) — reszta repo FW na MIT. Lustro: repo `bartek666666/stm8-swim-flasher-android`
   (`git subtree push --prefix=android flasher main` z katalogu `fw/`)
 

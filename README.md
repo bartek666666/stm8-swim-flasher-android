@@ -43,7 +43,7 @@ Android SDK (compileSdk 37, build-tools 37.0.0), JDK 21, no third-party librarie
 ./gradlew test assembleDebug
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
-Set `sdk.dir` in `local.properties` and `org.gradle.java.home` in `gradle.properties` for your machine.
+Set `sdk.dir` in `local.properties`; run Gradle with JDK 21 (`JAVA_HOME=/path/to/jdk-21 ./gradlew …`).
 Logs: `adb logcat -s Stm8Flash`.
 
 ## Adding another STM8
