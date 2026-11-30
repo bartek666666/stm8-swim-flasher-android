@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">STM8 Flasher</string>
+    <string name="app_name" translatable="false">STM8 Flasher</string>
     <string name="target">Target: %1$s</string>
     <string name="st_none">ST-Link not connected (OTG)</string>
     <string name="st_permission">ST-Link found — allow USB access</string>

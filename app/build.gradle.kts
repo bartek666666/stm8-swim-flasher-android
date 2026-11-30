@@ -9,11 +9,14 @@ android {
 
     defaultConfig {
         applicationId = "pl.bartek.stm8flash"
-        minSdk = 31
+        minSdk = 28
         targetSdk = 31
-        versionCode = 1
-        versionName = "0.1"
+        versionCode = 2
+        versionName = "0.2"
     }
+
+    // poza Google Play — targetSdk 31 jak w tof-scanner (bez wymogów API 33+)
+    lint { disable += "ExpiredTargetSdkVersion" }
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17

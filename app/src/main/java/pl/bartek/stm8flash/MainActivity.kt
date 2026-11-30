@@ -124,8 +124,9 @@ class MainActivity : Activity() {
             else -> {
                 status.setText(R.string.st_permission)
                 if (ask) {
-                    val pi = PendingIntent.getBroadcast(this, 0,
-                        Intent(ACTION_PERMISSION).setPackage(packageName), PendingIntent.FLAG_MUTABLE)
+                    // FLAG_MUTABLE od API 31 (system dopisuje EXTRA_PERMISSION_GRANTED); niżej PendingIntent jest mutowalny domyślnie
+                    val flags = if (Build.VERSION.SDK_INT >= 31) PendingIntent.FLAG_MUTABLE else 0
+                    val pi = PendingIntent.getBroadcast(this, 0, Intent(ACTION_PERMISSION).setPackage(packageName), flags)
                     usbManager.requestPermission(d, pi)
                 }
             }
