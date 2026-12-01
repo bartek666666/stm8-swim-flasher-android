@@ -12,6 +12,8 @@ The ST-Link / SWIM protocol code is a Kotlin port of `stlinkv2.c` from
 [stm8flash](https://github.com/vdudouyt/stm8flash) (Valentin Dudouyt and contributors), running on the Android USB
 Host API instead of libusb.
 
+<p align="center"><img src="docs/screenshot-en.png" alt="STM8 SWIM Flasher main screen" width="400"></p>
+
 ## Features
 - **Info** — ST-Link version, SWIM connection test, read-out protection state and option bytes.
 - **Backup** — option bytes, EEPROM and the whole 32 KB flash to
@@ -30,9 +32,9 @@ Deliberately **not** supported: writing option bytes or EEPROM, removing read-ou
 for that.
 
 ## Wiring
-Phone → USB-C OTG adapter → ST-Link V2 → valve pads (V3.2 board): **SWIM → S**, **RST → R**, **GND → G**.
-Power the valve **from its batteries**; leave the ST-Link 3.3 V **unconnected** (the phone's OTG port powers only the
-ST-Link). See [docs/hardware.md](https://github.com/bartek666666/hy368-trv-stm8-fw/blob/main/docs/hardware.md).
+Phone → USB-C OTG adapter → ST-Link V2 → valve pads (V3.2 board): **3.3 V → V**, **SWIM → S**, **GND → G**,
+**RST → R**. **Take the batteries out** — the valve runs from the ST-Link 3.3 V (powered by the phone's OTG port); enough
+for reading and flashing, too weak for the motor. See [docs/hardware.md](https://github.com/bartek666666/hy368-trv-stm8-fw/blob/main/docs/hardware.md).
 
 First connection: Android asks for USB permission (tick "always open" to start the app automatically when the
 ST-Link is plugged in).

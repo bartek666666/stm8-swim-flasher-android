@@ -16,7 +16,7 @@
     <string name="btn_write">Wgraj</string>
     <string name="done">gotowe w %1$.1f s</string>
     <string name="confirm_write">Wgrać %1$s (%2$d B) do flash %3$s?\n\nZapisywane są tylko zmienione bloki, potem weryfikacja. Option bytes i EEPROM bez zmian.</string>
-    <string name="hint_power">Zasilaj głowicę z baterii (3,3 V z ST-Linka niepodłączone). Uśpiony MCU nie odpowiada na SWIM: dotknij klawisza albo najpierw Obudź.</string>
+    <string name="hint_power">Wyjmij baterie i zasil głowicę z 3,3 V ST-Linka (→ V). Uśpiony MCU nie odpowiada na SWIM: dotknij klawisza albo najpierw Obudź.</string>
     <string name="wake_sent">Wysłano display_always_on ON — MCU nie zaśnie</string>
     <string name="sleep_sent">Wysłano display_always_on OFF</string>
     <string name="mqtt_host">Broker host[:port]</string>
