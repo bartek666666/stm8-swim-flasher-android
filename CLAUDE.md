@@ -17,7 +17,7 @@
   każda kończy się resetem MCU
 - `Mqtt.kt` — minimalny MQTT 3.1.1 (CONNECT/PUBLISH QoS0/DISCONNECT) do `display_always_on`
 - `MainActivity.kt` — jeden ekran bez XML-layoutów, zgoda USB (`PendingIntent` FLAG_MUTABLE), SAF z trwałym URI pliku, ustawienia MQTT w SharedPreferences
-- `res/values{,-pl}/strings.xml` — EN + PL; `res/xml/device_filter.xml` — 0483:3748 / 0483:374B
+- `res/values{,-pl}/strings.xml` — EN + PL; język wybierany przyciskiem 🌐 (`lang` w prefs `settings`: ""/en/pl, `attachBaseContext` + `recreate()`), `res/xml/locales_config.xml` = język aplikacji w Ustawieniach (Android 13+); `res/xml/device_filter.xml` — 0483:3748 / 0483:374B
 - `app/src/test/…/IntelHexTest.kt` — m.in. parsowanie prawdziwego `../build/trvfw.ihx` (ścieżka z `app/build.gradle.kts`)
 
 ## Stan

@@ -24,4 +24,6 @@
     <string name="mqtt_pass">Hasło</string>
     <string name="mqtt_base">Temat bazowy (zigbee2mqtt)</string>
     <string name="mqtt_device">Nazwa urządzenia w Z2M albo IEEE</string>
+    <string name="lang_title">Język</string>
+    <string name="lang_system">Systemowy</string>
 </resources>

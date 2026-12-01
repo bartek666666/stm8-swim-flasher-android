@@ -7,6 +7,7 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
+import android.content.res.Configuration
 import android.graphics.Typeface
 import android.hardware.usb.UsbDevice
 import android.hardware.usb.UsbManager
@@ -23,6 +24,7 @@ import android.widget.LinearLayout
 import android.widget.ProgressBar
 import android.widget.ScrollView
 import android.widget.TextView
+import java.util.Locale
 import java.util.concurrent.Executors
 
 /**
@@ -54,6 +56,14 @@ class MainActivity : Activity() {
         }
     }
 
+    /** Język z ustawień aplikacji ("" = systemowy) — nadpisuje locale przed utworzeniem widoków. */
+    override fun attachBaseContext(base: Context) {
+        val lang = base.getSharedPreferences("settings", MODE_PRIVATE).getString("lang", "") ?: ""
+        if (lang.isEmpty()) return super.attachBaseContext(base)
+        val cfg = Configuration(base.resources.configuration).apply { setLocale(Locale(lang)) }
+        super.attachBaseContext(base.createConfigurationContext(cfg))
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
@@ -71,6 +81,7 @@ class MainActivity : Activity() {
             button(R.string.btn_wake) { wake(true) },
             button(R.string.btn_sleep) { wake(false) },
             button(R.string.btn_mqtt, needsUsb = false) { mqttDialog() },
+            button(R.string.btn_lang, needsUsb = false) { langDialog() },
         ))
         root.addView(row(
             button(R.string.btn_info) { run(getString(R.string.btn_info)) { it.info() } },
@@ -253,6 +264,22 @@ class MainActivity : Activity() {
                     .putString("mqtt_base", base.text.toString().trim().ifEmpty { "zigbee2mqtt" })
                     .putString("mqtt_device", device.text.toString().trim())
                     .apply()
+            }
+            .setNegativeButton(android.R.string.cancel, null)
+            .show()
+    }
+
+    // ---- język ----
+
+    private fun langDialog() {
+        val codes = arrayOf("", "en", "pl")
+        val names = arrayOf(getString(R.string.lang_system), getString(R.string.lang_en), getString(R.string.lang_pl))
+        val cur = codes.indexOf(prefs.getString("lang", "") ?: "").coerceAtLeast(0)
+        AlertDialog.Builder(this)
+            .setTitle(R.string.lang_title)
+            .setSingleChoiceItems(names, cur) { d, i ->
+                d.dismiss()
+                if (i != cur) { prefs.edit().putString("lang", codes[i]).apply(); recreate() }
             }
             .setNegativeButton(android.R.string.cancel, null)
             .show()

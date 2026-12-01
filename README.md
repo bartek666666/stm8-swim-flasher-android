@@ -1,5 +1,9 @@
 # STM8 SWIM Flasher for Android
 
+[![Release](https://img.shields.io/github/v/release/bartek666666/stm8-swim-flasher-android)](https://github.com/bartek666666/stm8-swim-flasher-android/releases)
+[![License: GPL-2.0-or-later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](LICENSE)
+![Android](https://img.shields.io/badge/Android-USB%20OTG%2C%20no%20root-3DDC84)
+
 Flash an STM8 microcontroller from an Android phone with an **ST-Link V2** (or V2-1) connected through a **USB OTG**
 adapter — no PC, no root. Written for the HY368 / ZTRV-368 radiator valve firmware
 ([hy368-trv-stm8-fw](https://github.com/bartek666666/hy368-trv-stm8-fw)), target **STM8L052C6**.
@@ -19,6 +23,8 @@ Host API instead of libusb.
 - **Wake / LCD off** (optional) — publishes `{"display_always_on":"ON"|"OFF"}` to `zigbee2mqtt/<device>/set` over MQTT,
   so the valve's MCU stays awake for SWIM (a sleeping MCU answers `SWIM error 0x04`). Broker, user, password, base topic
   and device name are set under **MQTT…** (stored only on the phone).
+- **English / Polish UI** — follows the system language; override it with **🌐** in the app (or, on Android 13+, in
+  *Settings → Apps → STM8 Flasher → Language*).
 
 Deliberately **not** supported: writing option bytes or EEPROM, removing read-out protection. Use `stm8flash` on a PC
 for that.

@@ -25,4 +25,9 @@
     <string name="mqtt_pass">Password</string>
     <string name="mqtt_base">Base topic (zigbee2mqtt)</string>
     <string name="mqtt_device">Device friendly name or IEEE</string>
+    <string name="btn_lang" translatable="false">🌐</string>
+    <string name="lang_title">Language</string>
+    <string name="lang_system">System default</string>
+    <string name="lang_en" translatable="false">English</string>
+    <string name="lang_pl" translatable="false">Polski</string>
 </resources>
