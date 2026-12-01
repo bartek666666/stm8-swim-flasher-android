@@ -32,9 +32,14 @@ Deliberately **not** supported: writing option bytes or EEPROM, removing read-ou
 for that.
 
 ## Wiring
-Phone → USB-C OTG adapter → ST-Link V2 → valve pads (V3.2 board): **3.3 V → V**, **SWIM → S**, **GND → G**,
+Phone → USB-C OTG adapter → ST-Link V2 → valve pads (V3.2 / V4.0 board): **3.3 V → V**, **SWIM → S**, **GND → G**,
 **RST → R**. **Take the batteries out** — the valve runs from the ST-Link 3.3 V (powered by the phone's OTG port); enough
 for reading and flashing, too weak for the motor. See [docs/hardware.md](https://github.com/bartek666666/hy368-trv-stm8-fw/blob/main/docs/hardware.md).
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/bartek666666/hy368-trv-stm8-fw/main/docs/flashing-wired.jpg" alt="Valve with batteries out, ST-Link wired to the V S G R pads" width="380">
+  <img src="https://raw.githubusercontent.com/bartek666666/hy368-trv-stm8-fw/main/docs/flashing-phone.jpg" alt="The app after a verified write" width="190">
+</p>
 
 First connection: Android asks for USB permission (tick "always open" to start the app automatically when the
 ST-Link is plugged in).
